@@ -2,25 +2,24 @@
 頭部は柔らかく様々な植物の種が付着しており
 吸収する養分によって異なる植物が発芽する
 同様に個体の性格や特性も変化することがあり
-養分と進化の関係は未だ未解明の部分が多い","A newly born Mandragora.
-Has a soft head embedded with various seeds.
-Different plants will germinate
-depending on the nutrients it absorbs.
-Its character and special qualities may change.
-The link between its cultivation
-and growth evolution is still unknown.",ui\00_message\mandragora\mandragora_species_info.gmd,\ui\uGUIEncyclopedia.arc,uGUIEncyclopedia.arc,0,,Mandragora Info
+養分と進化の関係は未だ未解明の部分が多い","A newly emerged Mandragora.
+A variety of seeds are embedded within
+its soft headparts. Nutrient uptake changes
+what kind of plant will sprout, its unique
+personality, and its notable characteristics.
+The relationship between nutrient feed and
+evolution outcomes is largely unknown.",ui\00_message\mandragora\mandragora_species_info.gmd,\ui\uGUIEncyclopedia.arc,uGUIEncyclopedia.arc,0,,Mandragora Info
 1,MANDRAGORA_SPECIES_INFO_2,"最も基本的な成長を遂げたマンドラゴラ
 古代文献によると祖先は危険性の高い植物
 だったが、古代人が長い年月と多くの犠牲を
 払い改良した結果、狂気の叫喚と引き換えに
-活動的な手足と人懐こさを得たのだという","A Mandragora that has undergone
-the most basic growth.
-According to ancient texts,
-its ancestor was a highly dangerous plant.
-After the ancients spent many years
-and made a lot of sacrifice to improve it,
-it developed limbs and took kindly to people,
-though in exchange for its maddening screams.",ui\00_message\mandragora\mandragora_species_info.gmd,\ui\uGUIEncyclopedia.arc,uGUIEncyclopedia.arc,1,,Mandragora Info
+活動的な手足と人懐こさを得たのだという","A Mandragora in its first stage of growth.
+Texts of eld describe its ancestor as highly
+dangerous until ancient peoples improved it.
+By choosing to cultivate it for many years
+through many sacrifices, the Mandragora
+sprouted limbs and took on a more agreeable
+disposition instead of endlessly shrieking.",ui\00_message\mandragora\mandragora_species_info.gmd,\ui\uGUIEncyclopedia.arc,uGUIEncyclopedia.arc,1,,Mandragora Info
 2,MANDRAGORA_SPECIES_INFO_3,"栄養の偏りにより
 花を咲かせず成長したマンドラゴラ
 この生育状態の個体は丈夫で世話もしやすく
